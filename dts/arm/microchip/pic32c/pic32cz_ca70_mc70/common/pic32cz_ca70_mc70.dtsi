@@ -55,6 +55,16 @@
 			status = "disabled";
 		};
 
+		trng: trng@40070000 {
+			compatible = "microchip,trng-g3-entropy";
+			reg = <0x40070000 0x54>;
+			interrupts = <57 1>;
+			interrupt-names = "trng";
+			clocks = <&pmc CLOCK_MCHP_TRNG>;
+			clock-names = "mclk";
+			status = "disabled";
+		};
+
 		xdmac: dma0: dma-controller@40078000 {
 			compatible = "microchip,xdmac-g1-dma";
 			reg = <0x40078000 0x648>;
