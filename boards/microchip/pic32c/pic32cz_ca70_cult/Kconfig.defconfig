@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 Microchip Technology Inc.
+# SPDX-License-Identifier: Apache-2.0
+
+if BOARD_PIC32CZ_CA70_CULT
+
+if ETH_MCHP_GMAC_G2
+
+config EEPROM
+	default y if NVMEM
+
+endif # ETH_MCHP_GMAC_G2
+
+configdefault ETH_DRIVER
+	default y
+
+endif # BOARD_PIC32CZ_CA70_CULT
