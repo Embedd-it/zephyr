@@ -45,4 +45,5 @@ tests:
       - npcx4m8f_evb
       - npcx9m6f_evb
       - rts5912_evb
+      - pic32cz_ca70_cult
     tags: crypto
