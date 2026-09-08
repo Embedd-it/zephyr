@@ -1,0 +1,18 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 Microchip Technology Inc.
+# SPDX-License-Identifier: Apache-2.0
+
+title: Microchip TRNG g3 driver
+
+description: |
+  Microchip TRNG driver.
+
+  Group g3 TRNG driver supports following hardware peripherals:
+    - module name="TRNG" id="6334" version="G"
+
+compatible: "microchip,trng-g3-entropy"
+
+include: base.yaml
+
+properties:
+  reg:
+    required: true
