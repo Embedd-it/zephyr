@@ -1,4 +1,4 @@
-# Copyright (c) 2025 Microchip Technology Inc.
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026 Microchip Technology Inc.
 # SPDX-License-Identifier: Apache-2.0
 
 config ENTROPY_MCHP_TRNG_G1
@@ -16,3 +16,11 @@ config ENTROPY_MCHP_TRNG_G2
 	select ENTROPY_HAS_DRIVER
 	help
 	  This option enables Entropy driver for group (g2).
+
+config ENTROPY_MCHP_TRNG_G3
+	bool "Microchip MCHP G3 Entropy Driver"
+	default y
+	depends on DT_HAS_MICROCHIP_TRNG_G3_ENTROPY_ENABLED
+	select ENTROPY_HAS_DRIVER
+	help
+	  This option enables Entropy driver for group (g3).
