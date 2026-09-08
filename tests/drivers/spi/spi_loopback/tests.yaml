@@ -84,6 +84,18 @@ tests:
       - pic32cz_ca80_cult
       - pic32cm_jh01_cpro
 
+  drivers.spi.pic32cz_ca70_cult.gpio_cs.loopback:
+    extra_args:
+      - DTC_OVERLAY_FILE="boards/pic32cz_ca70_cult_gpio_cs.overlay"
+    platform_allow:
+      - pic32cz_ca70_cult
+
+  drivers.spi.pic32cz_ca70_cult.spi_cs.loopback:
+    extra_args:
+      - DTC_OVERLAY_FILE="boards/pic32cz_ca70_cult_spi_cs.overlay"
+    platform_allow:
+      - pic32cz_ca70_cult
+
   drivers.spi.loopback.dma:
     filter: CONFIG_SPI_HAS_DMA
     extra_configs:
