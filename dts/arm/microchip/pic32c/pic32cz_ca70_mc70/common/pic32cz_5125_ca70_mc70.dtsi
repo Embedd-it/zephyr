@@ -7,6 +7,7 @@
 &flash0 {
 	reg = <0x00400000 DT_SIZE_K(512)>;
 	ranges = <0x0 0x00400000 DT_SIZE_K(512)>;
+	erase-blocks = <&eefc 8 2048>, <&eefc 62 8192>;
 };
 
 &sram0 {
