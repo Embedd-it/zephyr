@@ -14,6 +14,8 @@ supported:
   - dma
   - gpio
   - i2c
+  - net
   - pinctrl
   - uart
+  - netif:eth
 vendor: microchip
