@@ -34,6 +34,10 @@
 	};
 };
 
+&eefc {
+	status = "okay";
+};
+
 &uart1 {
 	current-speed = <115200>;
 
