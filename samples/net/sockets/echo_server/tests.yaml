@@ -16,6 +16,7 @@ tests:
       - qemu_x86
       - qemu_x86_64
       - sam_e70_xplained/same70q21
+      - pic32cz_ca70_cult
       - frdm_k64f
       - qemu_cortex_m3
       - frdm_kw41z
